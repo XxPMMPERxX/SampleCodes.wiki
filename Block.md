@@ -16,6 +16,24 @@ if ($block instanceof FenceGate) {
 }
 ```
 
+# チェストの中身を取得
+```php
+$chest = $world->getTile($block->getPosition());
+if ($chest instanceof TileChest) {
+    $contents = $chest->getInventory()->getContents();
+}
+```
+
+# 釜戸の中身を取得
+```php
+$furnace = $world->getTile($block->getPosition());
+if ($furnace instanceof TileFurnace) {
+    $result = $furnace->getInventory()->getItem(FurnaceInventory::SLOT_RESULT);
+    $fuel = $furnace->getInventory()->getItem(FurnaceInventory::SLOT_FUEL);
+    $input = $furnace->getInventory()->getItem(FurnaceInventory::SLOT_INPUT);
+}
+```
+
 # 看板の文字取得
 ```php
 if ($block instanceof BaseSign) {
