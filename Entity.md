@@ -18,3 +18,9 @@ foreach ($ironGolem->getViewers() as $viewer) {
     );
 }
 ```
+
+# フグのレンダーを変更する
+```php
+$style = 0; // Unpuffed=0, Semi-puffed=1, Fully Puffed=2
+$entity->getNetworkProperties()->setInt(EntityMetadataProperties::VARIANT, $style);
+```
