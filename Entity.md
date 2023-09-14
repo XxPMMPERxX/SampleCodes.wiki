@@ -1,8 +1,3 @@
-# 基礎知識
-```php
-// TODO
-```
-
 # ゴーレムのひび割れを変更する
 ```php
 /** @var IronGolem&Living $ironGolem */
