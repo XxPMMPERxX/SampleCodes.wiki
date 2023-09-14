@@ -19,7 +19,7 @@ if ($block instanceof FenceGate) {
 # 看板の文字取得
 ```php
 if ($block instanceof BaseSign) {
-    $signText = $block->getSignText();
+    $signText = $block->getText();
     $line1 = $signText->getLine(0); // string
     $line2 = $signText->getLine(1);
     $line3 = $signText->getLine(2);
