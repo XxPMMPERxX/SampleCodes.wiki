@@ -22,16 +22,3 @@ public function onBlockPlace(BlockPlaceEvent $event) : void {
     }
 }
 ```
-
-# Entity関係
-## EntityDamageByEntityEvent
-### 攻撃者と被攻撃者がプレイヤーかどうかを判定する
-```php
-public function onEntityDamageByEntity(EntityDamageByEntityEvent $event) : void {
-    $damager = $event->getDamager();
-    $entity = $event->getEntity();
-    if ($damager instanceof Player && $entity instanceof Player) {
-        // コード
-    }
-}
-```
