@@ -15,3 +15,16 @@ if ($block instanceof FenceGate) {
     $block->setOpen($open);
 }
 ```
+
+# 看板の文字取得
+```php
+if ($block instanceof BaseSign) {
+    $signText = $block->getSignText();
+    $line1 = $signText->getLine(0); // string
+    $line2 = $signText->getLine(1);
+    $line3 = $signText->getLine(2);
+    $line4 = $signText->getLine(3);
+
+    $lines = $signText->getLines(); // string[]
+}
+```
