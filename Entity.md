@@ -3,7 +3,7 @@
 // TODO
 ```
 
-# IronGolemのひび割れ具合を調整する
+# ゴーレムのひび割れを変更する
 ```php
 /** @var IronGolem&Living $ironGolem */
 /** @var int $health */
