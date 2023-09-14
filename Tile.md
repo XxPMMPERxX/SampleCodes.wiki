@@ -1,20 +1,19 @@
-# Tile
-## 基礎知識
+# 基礎知識
 ```php
 // TODO
 ```
 
-## Sign
+# Sign
 ```php
 // TODO
 ```
 
-## Chest
+# Chest
 ```php
 // TODO
 ```
 
-## Furnace
+# Furnace
 ```php
 // TODO
 ```
