@@ -11,6 +11,7 @@ $world->addSound($sound);
 ```
 
 ## PlaySoundPacket
+[サウンド名一覧](https://gist.github.com/Nnse/db6561e32f19547bc33f8a81b44d063b)
 ```php
 $pk = new PlaySoundPacket();
 $pk->soundName = "<sound name>"; // string
@@ -18,7 +19,6 @@ $pk->volume = 1.0; // float
 $pk->pitch = 1.0; // float
 $player->getNetworkSession()->sendDataPacket($pk);
 ```
-[サウンド名一覧](https://gist.github.com/Nnse/db6561e32f19547bc33f8a81b44d063b)
 
 ## LevelSoundEventPacket
 ```php
