@@ -1,14 +1,17 @@
-# 基礎知識
+# ドアやゲートの開け閉め
 ```php
-// TODO
-```
+if ($block instanceof Door) {
+    $open = true;
+    $block->setOpen($open);
+}
 
-# StairShape
-```php
-// TODO
-```
+if ($block instanceof Trapdoor) {
+    $open = true;
+    $block->setOpen($open);
+}
 
-# SlabType
-```php
-// TODO
+if ($block instanceof FenceGate) {
+    $open = true;
+    $block->setOpen($open);
+}
 ```
