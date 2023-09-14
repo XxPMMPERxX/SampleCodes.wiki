@@ -45,11 +45,11 @@ $pk = SpawnParticleEffectPacket::create(
     $particleName,
     null
 );
-$player->getNetworkSession()->senddataPacket($pk);
+$player->getNetworkSession()->sendDataPacket($pk);
 ```
 
 ## LevelEventPacket
 ```php
 $pk = LevelEventPacket::create($event, 0, $position);
-$player->getNetworkSession()->senddataPacket($pk);
+$player->getNetworkSession()->sendDataPacket($pk);
 ```
