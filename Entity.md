@@ -1,3 +1,7 @@
+# 基礎知識
+```php
+```
+
 # IronGolemのひび割れ具合を調整する
 ```php
 /** @var IronGolem&Living $ironGolem */
