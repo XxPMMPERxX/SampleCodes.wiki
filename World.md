@@ -1,8 +1,3 @@
-# 基礎知識
-```php
-// TODO
-```
-
 # サウンドの再生
 ## WorldのaddSound関数
 ```php
